@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Button Library</title>
+<meta name="description" content="Ten hand-tracked buttons for mixed reality, in the browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23ff8a1e' d='M0 4h16v6l-2 2H0z'/%3E%3C/svg%3E">
+<style>@font-face{font-family:Orbitron;font-weight:700;src:url(./fonts/Orbitron-Bold.ttf)}@font-face{font-family:Oxanium;font-weight:600;src:url(./fonts/Oxanium-SemiBold.ttf)}*{box-sizing:border-box}[hidden]{display:none!important}html,body{color:#f5f7ff;background:#06070a;height:100%;margin:0;font:600 16px/1.4 Oxanium,sans-serif;overflow:hidden}#view{touch-action:none;width:100%;height:100%;position:fixed;inset:0}header,footer{padding:20px max(20px, env(safe-area-inset-left));pointer-events:none;justify-content:space-between;gap:16px 24px;display:flex;position:fixed;left:0;right:0}header{align-items:flex-start;top:0}footer{flex-wrap:wrap;align-items:flex-end;bottom:0}header>*,footer>*{pointer-events:auto}h1{margin:0;font:700 18px/1.2 Orbitron,sans-serif}p{color:#aeb6c2;max-width:44ch;margin:4px 0 0}#name{color:#f5f7ff}#error{color:#ff2fa3}button{font:inherit;color:inherit;cursor:pointer;background:0 0;border:0}#enter{color:#06070a;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%);background:#ff8a1e;min-height:52px;padding:14px 28px;font-size:20px}#enter:hover{background:#f5f7ff}#enter:disabled{opacity:.5}#sets{display:flex}#sets button{color:#aeb6c2;border-bottom:2px solid #2a2f3a;min-width:44px;min-height:44px}#sets button:hover{color:#f5f7ff}#sets [aria-current=true]{color:#ff8a1e;border-color:#ff8a1e}:focus-visible{outline-offset:2px;outline:2px solid #3d5afe}details{color:#aeb6c2;text-align:right;font-size:13px}summary{cursor:pointer;padding:12px 0}details div{background:#06070a;max-width:46ch;padding:12px 0 0 12px}a{color:inherit}@media (max-width:640px){header{flex-direction:column}#sets button{min-width:40px}}</style>
+  <script type="module" crossorigin src="./assets/index-BdTS8rf9.js"></script>
+</head>
+<body>
+<canvas id="view" aria-label="The current button in 3D"></canvas>
+<header>
+  <div><h1>Button Library</h1><p id="nohmd">Open this page in your headset's browser to use your hands.</p><p id="error" role="alert"></p></div>
+  <button id="enter" hidden>Enter AR</button>
+</header>
+<footer>
+  <div><p id="name"></p><p id="how"></p><nav id="sets" aria-label="Buttons"></nav></div>
+  <details><summary>Credits</summary><div>
+    Button shapes adapted from <a href="https://www.figma.com/design/ePowOgk20mrdpsi4bPF3zB">Sci-fi UI Kit (Free)</a> by Duaa Almahyani, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+    Icons: <a href="https://github.com/google/material-design-icons">Material Symbols</a> by Google, turned into distance fields, <a href="./KitIcons-LICENSE.txt">Apache 2.0</a>.
+    Fonts: <a href="./fonts/Orbitron-OFL.txt">Orbitron</a> and <a href="./fonts/Oxanium-OFL.txt">Oxanium</a>, OFL 1.1.
+    Made with <a href="./three-LICENSE.txt">three.js</a> (MIT).
+  </div></details>
+</footer>
+</body>
+</html>
